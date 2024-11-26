@@ -3,3 +3,4 @@
 - 2024-11-24: update license headers
 - 2024-11-26: document deployment steps
 - 2024-11-26: improve error handling in deploy script
+- 2024-11-26: add frontend skeleton
