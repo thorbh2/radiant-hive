@@ -4,3 +4,4 @@
 - 2024-11-26: document deployment steps
 - 2024-11-26: improve error handling in deploy script
 - 2024-11-26: add frontend skeleton
+- 2024-11-30: add metadata generation script
