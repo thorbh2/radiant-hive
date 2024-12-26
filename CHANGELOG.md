@@ -6,3 +6,4 @@
 - 2024-11-26: add frontend skeleton
 - 2024-11-30: add metadata generation script
 - 2024-12-24: add whitelist merkle verification
+- 2024-12-26: document deployment steps
