@@ -8,3 +8,4 @@
 - 2024-12-24: add whitelist merkle verification
 - 2024-12-26: document deployment steps
 - 2024-12-28: bump dependency versions
+- 2025-01-21: add metadata generation script
