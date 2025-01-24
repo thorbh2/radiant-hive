@@ -10,3 +10,4 @@
 - 2024-12-28: bump dependency versions
 - 2025-01-21: add metadata generation script
 - 2025-01-21: tweak gas limits in config
+- 2025-01-24: style landing page
